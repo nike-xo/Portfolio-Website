@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adenike Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <img src="images/photo.jpg" class="hero__image" alt="Adenike Photo">
+    <h1 class="hero__name">ADENUGBA ADENIKE PRINCESS</h1>
+    <p class="hero__title">Computer Science Student | Web Developer</p>
+    <button class="hero__button" onclick="scrollToAbout()">Welcome</button>
+  </header>
+
+  <!-- About Me Section -->
+  <section class="about">
+    <h2 class="section__title">About Me</h2>
+    <p class="section__text">
+      My name is Adenugba Adenike Princess, a Computer Science student passionate about web development and technology. I enjoy creating responsive and interactive websites using modern technologies such as HTML, CSS, JavaScript, and Node.js. I am constantly learning and improving my skills in software development and database systems.
+    </p>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="skills">
+    <h2 class="section__title">Skills</h2>
+    <div class="skill">
+      <span>HTML</span>
+      <div class="skill__bar skill__html"></div>
+    </div>
+    <div class="skill">
+      <span>CSS</span>
+      <div class="skill__bar skill__css"></div>
+    </div>
+    <div class="skill">
+      <span>JavaScript</span>
+      <div class="skill__bar skill__js"></div>
+    </div>
+    <div class="skill">
+      <span>Node.js</span>
+      <div class="skill__bar skill__node"></div>
+    </div>
+    <div class="skill">
+      <span>MongoDB</span>
+      <div class="skill__bar skill__mongo"></div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact">
+    <h2 class="section__title">Contact Me</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+    <p id="response"></p>
+  </section>
+
+<script src="script.js"></script>
+</body>
+</html>
